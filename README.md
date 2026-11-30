@@ -1,6 +1,6 @@
-# CutefishOS Wallpaper
+# Titanium Wallpaper
 
-CutefishOS's system wallpapers and account pictures.
+Titanium's system wallpapers and account pictures.
 
 ## License
 
